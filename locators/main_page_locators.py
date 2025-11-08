@@ -1,0 +1,16 @@
+from selenium.webdriver.common.by import By
+
+enter_account_button = (By.XPATH, '//button[@class="button_button__33qZ0 button_button_type_primary__1O7Bx button_button_size_large__G21Vg"]')
+header_buttons = (By.XPATH, '//a[@class="AppHeader_header__link__3D_hX"]')
+constructor_button = (By.XPATH, '//p[@class="AppHeader_header__linkText__3q_va ml-2" and text()="Конструктор"]')
+ingredient_items = (By.XPATH, '//a[@class="BurgerIngredient_ingredient__1TVf6 ml-4 mr-4 mb-8"]')
+details_modal_title = (By.XPATH, '//h2[@class="Modal_modal__title_modified__3Hjkd Modal_modal__title__2L34m text text_type_main-large pl-10"]')
+details_modal_close_button = (By.XPATH, '//button[@class="Modal_modal__close_modified__3V5XS Modal_modal__close__TnseK"]')
+hidden_ingredient_modal = (By.CLASS_NAME, 'Modal_modal__P3_V5')
+hidden_global_modal = (By.XPATH, '//div[@class="Modal_modal_overlay__x2ZCr"]')
+bun_ingredient_card = (By.XPATH, '(//ul[@class="BurgerIngredients_ingredients__list__2A-mT"])[1]/a[1]')
+basket_constructor = (By.XPATH, '//ul[@class="BurgerConstructor_basket__list__l9dp_"]')
+count_element = (By.XPATH, '(//ul[@class="BurgerIngredients_ingredients__list__2A-mT"])[1]/a[1]/div/p')
+create_order_button = (By.XPATH, '//button[text()="Оформить заказ"]')
+order_feed_button = (By.XPATH, '//li[@class="undefined ml-2"]')
+success_modal_text = (By.XPATH, '//div[@class="Modal_modal__textContainer__9TwLS"]/p[@class="undefined text text_type_main-small mb-2"]')
